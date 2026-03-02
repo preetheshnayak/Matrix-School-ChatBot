@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix School Chatbot - Ask Me Anything</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <h1>🎓 Matrix</h1>
+                <p>School Assistant Bot</p>
+            </div>
+            
+            <div class="categories">
+                <h3>Categories</h3>
+                <div id="categories-list" class="category-list">
+                    <!-- Categories will be loaded here -->
+                </div>
+            </div>
+            
+            <div class="sidebar-footer">
+                <button class="btn-clear" onclick="clearChat()">Clear Chat</button>
+                <button class="btn-back" onclick="goToDashboard()">← Back to Dashboard</button>
+                <p class="version">v2.0</p>
+            </div>
+        </div>
+
+        <!-- Main Chat Area -->
+        <div class="main-content">
+            <div class="header">
+                <h2>Matrix School Chatbot</h2>
+                <p>Ask questions about admission, academics, campus life, and more!</p>
+            </div>
+
+            <!-- Messages Container -->
+            <div id="messages-container" class="messages-container">
+                <div class="message bot-message">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p>Hello! 👋 Welcome to Matrix School's chatbot. I'm here to answer your questions about admission, academics, campus facilities, student support, and everything else about Matrix. How can I help you today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suggestions -->
+            <div id="suggestions-container" class="suggestions-container">
+                <p class="suggestions-title">Popular Questions:</p>
+                <div id="suggested-questions" class="suggested-questions">
+                    <!-- Suggestions will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="file-section">
+                    <label for="file-upload" class="file-label">
+                        <span class="file-icon">📎</span>
+                        <span>Attach File</span>
+                    </label>
+                    <input type="file" id="file-upload" accept="image/*,.pdf,.doc,.docx,.txt" style="display: none;">
+                    <div id="file-preview" class="file-preview"></div>
+                </div>
+                
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        id="message-input" 
+                        class="message-input" 
+                        placeholder="Ask about admission, academics, campus, support, events... or ask about your uploaded document"
+                        autocomplete="off"
+                    >
+                    <button class="voice-button" id="voice-button" title="Click to speak">
+                        <span class="voice-icon">🎤</span>
+                    </button>
+                    <button class="send-button" onclick="sendMessage()">
+                        <span>Send</span>
+                        <span class="send-icon">➤</span>
+                    </button>
+                </div>
+                <div class="voice-status" id="voice-status" style="display: none;">
+                    <p id="voice-status-text">Listening...</p>
+                </div>
+                <div class="voice-controls">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="voice-response-toggle" checked>
+                        <span>🔊 Voice Response</span>
+                    </label>
+                </div>
+                <p class="input-hint">Press Enter to send • Click 🎤 to speak • Click 📎 to attach file</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner hidden">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

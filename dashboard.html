@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix School - Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard-style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-section">
+                <h1>🎓 Matrix School</h1>
+                <p>Excellence in Education</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" onclick="scrollToSection('home')">Home</a></li>
+                <li><a href="#brochure" class="nav-link" onclick="scrollToSection('brochure')">Brochure</a></li>
+                <li><a href="#faculty" class="nav-link" onclick="scrollToSection('faculty')">Faculty</a></li>
+                <li><a href="#facilities" class="nav-link" onclick="scrollToSection('facilities')">Facilities</a></li>
+                <li><button class="btn-chat" onclick="openChatbot()">💬 Chat with Bot</button></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#home" onclick="scrollToSection('home'); toggleMenu()">Home</a>
+        <a href="#brochure" onclick="scrollToSection('brochure'); toggleMenu()">Brochure</a>
+        <a href="#faculty" onclick="scrollToSection('faculty'); toggleMenu()">Faculty</a>
+        <a href="#facilities" onclick="scrollToSection('facilities'); toggleMenu()">Facilities</a>
+        <button class="btn-chat" onclick="openChatbot(); toggleMenu()">💬 Chat with Bot</button>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Matrix School</h1>
+            <p>Empowering Young Minds for a Better Tomorrow</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('brochure')">📄 Download Brochure</button>
+                <button class="btn-secondary" onclick="openChatbot()">💬 Ask Questions</button>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Brochure Section -->
+    <section id="brochure" class="brochure">
+        <div class="container">
+            <h2>School Brochure</h2>
+            <div class="brochure-content">
+                <div class="brochure-card">
+                    <div class="brochure-icon">🎓</div>
+                    <h3>Academic Programs</h3>
+                    <p>We offer comprehensive educational programs from Primary to Senior Secondary with special focus on STEM, Arts, and Commerce streams.</p>
+                    <ul>
+                        <li>Primary (Classes 1-5)</li>
+                        <li>Secondary (Classes 6-10)</li>
+                        <li>Senior Secondary (Classes 11-12)</li>
+                        <li>Advanced Placement Courses</li>
+                    </ul>
+                </div>
+
+                <div class="brochure-card">
+                    <div class="brochure-icon">⚽</div>
+                    <h3>Extracurricular Activities</h3>
+                    <p>Beyond academics, we offer a wide range of activities to develop skills in sports, arts, music, and leadership.</p>
+                    <ul>
+                        <li>Sports: Cricket, Basketball, Badminton, Tennis</li>
+                        <li>Arts: Painting, Sculpture, Drama</li>
+                        <li>Music: Vocal, Classical, Modern</li>
+                        <li>Clubs: Debate, Science, Technology</li>
+                    </ul>
+                </div>
+
+                <div class="brochure-card">
+                    <div class="brochure-icon">🏆</div>
+                    <h3>Student Support Services</h3>
+                    <p>We provide comprehensive support to ensure every student's success and well-being throughout their school journey.</p>
+                    <ul>
+                        <li>Guidance & Counseling Services</li>
+                        <li>Career Counseling</li>
+                        <li>Academic Tutoring</li>
+                        <li>Mental Health Support</li>
+                    </ul>
+                </div>
+
+                <div class="brochure-card">
+                    <div class="brochure-icon">🌐</div>
+                    <h3>Admissions</h3>
+                    <p>We welcome bright and talented students from diverse backgrounds. Our admission process is transparent and merit-based.</p>
+                    <ul>
+                        <li>Entrance Examination</li>
+                        <li>Interview Process</li>
+                        <li>Scholarship Programs</li>
+                        <li>Merit Assistance</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="brochure-download">
+                <button class="btn-download" onclick="downloadBrochure()">📥 Download Full Brochure (PDF)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section id="faculty" class="faculty">
+        <div class="container">
+            <h2>Our Faculty</h2>
+            <p class="section-subtitle">Dedicated Educators Committed to Student Success</p>
+            
+            <div class="faculty-grid">
+                <!-- Faculty Member 1 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">👨‍🏫</div>
+                    <h3>Dr. Rajesh Kumar</h3>
+                    <p class="faculty-title">Principal, Mathematics & Physics</p>
+                    <p class="faculty-bio">Ph.D. in Physics with 18 years of teaching experience. Specializes in advanced mathematics and physics for competitive exams.</p>
+                    <div class="faculty-details">
+                        <span class="qualification">M.Sc, B.Ed, Ph.D</span>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 2 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">👩‍🏫</div>
+                    <h3>Ms. Priya Sharma</h3>
+                    <p class="faculty-title">Head, English & Literature</p>
+                    <p class="faculty-bio">Expert in English literature and communication skills with 15 years of experience in shaping students' language proficiency.</p>
+                    <div class="faculty-details">
+                        <span class="qualification">M.A, B.Ed</span>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 3 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">👨‍🏫</div>
+                    <h3>Mr. Anil Patel</h3>
+                    <p class="faculty-title">Head, Science Department</p>
+                    <p class="faculty-bio">Innovative educator with 20 years of experience in making science practical and engaging for students.</p>
+                    <div class="faculty-details">
+                        <span class="qualification">M.Sc, B.Ed</span>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 4 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">👩‍🏫</div>
+                    <h3>Dr. Neha Singh</h3>
+                    <p class="faculty-title">Head, Arts & Social Studies</p>
+                    <p class="faculty-bio">Doctorate in History with expertise in making social studies interactive and relevant to modern world.</p>
+                    <div class="faculty-details">
+                        <span class="qualification">M.A, B.Ed, Ph.D</span>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 5 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">👨‍🏫</div>
+                    <h3>Mr. Vikram Desai</h3>
+                    <p class="faculty-title">IT & Computer Science</p>
+                    <p class="faculty-bio">Tech enthusiast with 12 years of experience in teaching coding, web development, and artificial intelligence.</p>
+                    <div class="faculty-details">
+                        <span class="qualification">M.Tech, B.Ed</span>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 6 -->
+                <div class="faculty-card">
+                    <div class="faculty-image">👩‍🏫</div>
+                    <h3>Ms. Anjali Verma</h3>
+                    <p class="faculty-title">Physical Education & Sports</p>
+                    <p class="faculty-bio">National-level athlete and PE specialist committed to building healthy and disciplined students.</p>
+                    <div class="faculty-details">
+                        <span class="qualification">M.A, B.Ed, Sports Cert</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="facilities">
+        <div class="container">
+            <h2>Our Facilities</h2>
+            <p class="section-subtitle">State-of-the-Art Infrastructure for Holistic Learning</p>
+            
+            <div class="facilities-grid">
+                <div class="facility-item">
+                    <div class="facility-icon">🔬</div>
+                    <h3>Modern Science Labs</h3>
+                    <p>Well-equipped physics, chemistry, and biology laboratories with latest instruments and safety measures.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">💻</div>
+                    <h3>Computer Lab</h3>
+                    <p>High-speed internet connectivity and latest computers for coding and IT education with advanced software.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">📚</div>
+                    <h3>Library</h3>
+                    <p>Comprehensive library with 10,000+ books, digital resources, and quiet study areas.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">⚽</div>
+                    <h3>Sports Complex</h3>
+                    <p>Basketball court, badminton court, tennis court, cricket field, and regular gymnastics equipment.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🎨</div>
+                    <h3>Art & Music Studio</h3>
+                    <p>Dedicated spaces for art classes, music practice, with instruments and art materials.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🍽️</div>
+                    <h3>Cafeteria</h3>
+                    <p>Hygienic, nutritious food served with menu variety including vegetarian and non-vegetarian options.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🚌</div>
+                    <h3>Transportation</h3>
+                    <p>Safe and reliable transport service covering major areas with trained and courteous staff.</p>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">🏥</div>
+                    <h3>Medical Clinic</h3>
+                    <p>On-campus health center with qualified nurse and doctor for student health and emergencies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Button (Floating) -->
+    <button class="floating-chat-btn" onclick="openChatbot()" title="Open Chatbot">
+        <span class="chat-icon">💬</span>
+        <span class="chat-text">Chat</span>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Matrix School. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            <div class="social-links">
+                <a href="#" title="Facebook">f</a>
+                <a href="#" title="Twitter">𝕏</a>
+                <a href="#" title="Instagram">📷</a>
+                <a href="#" title="LinkedIn">in</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/dashboard-script.js"></script>
+</body>
+</html>
